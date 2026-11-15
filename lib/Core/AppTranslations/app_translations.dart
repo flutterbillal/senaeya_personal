@@ -15,6 +15,7 @@ class AppTranslations extends Translations {
   @override
   Map<String, Map<String, String>> get keys => {
         'en': {
+          'Update': 'Update',
           'spare parts': 'spare parts',
           'confirm_password': 'Confirm Password',
           'new_password': 'New Password (Optional)',
@@ -608,6 +609,7 @@ class AppTranslations extends Translations {
           'location_selected_successfully': 'Location selected successfully!',
         },
         'ar': {
+          'Update': 'تحديث',
           'spare parts': 'قطع غيار',
           'confirm_password': 'تأكيد كلمة المرور',
           'new_password': 'كلمة المرور الجديدة (اختياري)',
@@ -1192,6 +1194,7 @@ class AppTranslations extends Translations {
           'location_selected_successfully': 'تم تحديد الموقع بنجاح!',
         },
         'bn': {
+          'Update': 'আপডেট',
           'spare parts': 'স্পেয়ার পার্টস',
           'confirm_password': 'পাসওয়ার্ড নিশ্চিত করুন',
           'new_password': 'নতুন পাসওয়ার্ড (ঐচ্ছিক)',
@@ -1801,6 +1804,7 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'গাড়ির ধরন',
         },
         'hi': {
+          'Update': 'अद्यतन',
           'spare parts': 'स्पेयर पार्ट्स',
           'VAT Number (optional)': 'वैट नंबर (वैकल्पिक)',
           'Customer name': 'ग्राहक का नाम',
@@ -2400,6 +2404,7 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'कारों के प्रकार',
         },
         'fil': {
+          'Update': 'I-update',
           'spare parts': 'mga piyesa',
           'confirm_password': 'Kumpirmahin ang Password',
           'new_password': 'Bagong Password (Opsyonal)',
@@ -3035,6 +3040,7 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'Mga Uri ng Sasakyan',
         },
         'ur': {
+          'Update': 'اپ ڈیٹ',
           'spare parts': 'اسپیئر پارٹس',
           'confirm_password': 'پاس ورڈ کی تصدیق کریں',
           'new_password': 'نیا پاس ورڈ (اختیاری)',

@@ -81,6 +81,10 @@ class MyApp extends StatelessWidget {
       child: Directionality(
         textDirection: TextDirection.rtl,
         child: GetMaterialApp(
+          onGenerateTitle: (context) {
+            final primaryLocale = WidgetsBinding.instance.platformDispatcher.locale;
+            return primaryLocale.languageCode.toLowerCase() == 'ar' ? 'الصناعية' : 'Senaeya';
+          },
           navigatorKey: Get.key,
           initialRoute: AppRoute.splashScreen,
           getPages: AppRoute.routes,
