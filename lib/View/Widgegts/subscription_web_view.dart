@@ -1,4 +1,4 @@
-import 'package:Senaeya/Core/AppRoute/app_route.dart';
+﻿import 'package:Senaeya/Core/AppRoute/app_route.dart';
 import 'package:Senaeya/Utils/AppLog/app_log.dart';
 import 'package:Senaeya/View/Screens/profile_screen/model/subscription_details_model.dart';
 import 'package:Senaeya/View/Screens/profile_screen/repo/profile_repo.dart';
@@ -202,7 +202,8 @@ void openSubscriptionWebView(BuildContext context, String paymentUrl,
               isPaymentHandled = true;
               CustomAlert.showInfo(
                 context: Get.context!,
-                message: "${'Payment Failed'.tr}\n ${'Something went wrong'.tr}",
+                message:
+                    "${'Payment Failed'.tr}\n ${'Something went wrong'.tr}",
                 onPressed: () {
                   Navigator.of(context).pop(); // Close alert dialog
                   Navigator.of(context).pop(); // Close webview
@@ -218,6 +219,20 @@ void openSubscriptionWebView(BuildContext context, String paymentUrl,
               context: Get.context!,
               message:
                   "${'Payment Cancelled'.tr}\n ${'Your subscription payment was cancelled.'.tr}",
+              onPressed: () {
+                Navigator.of(context).pop(); // Close alert dialog
+                Navigator.of(context).pop(); // Close webview
+              },
+            );
+            return NavigationDecision.prevent;
+          } else if (request.url.contains("message=DECLINED")) {
+            // User explicitly cancelled from a cancellation URL
+            isPaymentHandled = true;
+            logger.i("Payment Declined URL detected: ${request.url}");
+            CustomAlert.showInfo(
+              context: Get.context!,
+              message:
+                  "${'Payment Failed'.tr}\n ${'Your subscription payment was not successful.'.tr}",
               onPressed: () {
                 Navigator.of(context).pop(); // Close alert dialog
                 Navigator.of(context).pop(); // Close webview
