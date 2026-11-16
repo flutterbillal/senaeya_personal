@@ -239,6 +239,21 @@ void openSubscriptionWebView(BuildContext context, String paymentUrl,
               },
             );
             return NavigationDecision.prevent;
+          } else if (request.url.contains("message=INSUFFICIENT")) {
+            // User explicitly cancelled from a cancellation URL
+            isPaymentHandled = true;
+            logger.i("Payment Declined URL detected: ${request.url}");
+            CustomAlert.showInfo(
+              title: 'INSUFFICIENT BALANCE'.tr,
+              context: Get.context!,
+              message:
+                  "${'Payment Failed'.tr}\n ${'Your subscription payment was not successful.'.tr}",
+              onPressed: () {
+                Navigator.of(context).pop(); // Close alert dialog
+                Navigator.of(context).pop(); // Close webview
+              },
+            );
+            return NavigationDecision.prevent;
           }
 
           // For all intermediate URLs (e.g. 3DS bank OTP page, verification redirects), allow normal navigation
