@@ -1,4 +1,4 @@
-import 'package:get/get.dart';
+﻿import 'package:get/get.dart';
 
 /*'Change engine oil'.tr,
 'Change the engine oil filter'.tr,
@@ -15,6 +15,8 @@ class AppTranslations extends Translations {
   @override
   Map<String, Map<String, String>> get keys => {
         'en': {
+          'INSUFFICIENT BALANCE': 'INSUFFICIENT BALANCE',
+          'Expired Card': 'Expired Card',
           "Thank you... You have subscribed to Senaeya App":
               'Thank you... You have subscribed to Senaeya App',
           'Update': 'Update',
@@ -611,6 +613,8 @@ class AppTranslations extends Translations {
           'location_selected_successfully': 'Location selected successfully!',
         },
         'ar': {
+          'INSUFFICIENT BALANCE': 'الرصيد غير كافٍ',
+          'Expired Card': 'بطاقة منتهية الصلاحية',
           "Thank you... You have subscribed to Senaeya App":
               'شكراً لك... لقد اشتركت في تطبيق الصناعية',
           'Update': 'تحديث',
@@ -1198,6 +1202,8 @@ class AppTranslations extends Translations {
           'location_selected_successfully': 'تم تحديد الموقع بنجاح!',
         },
         'bn': {
+          'INSUFFICIENT BALANCE': 'পর্যাপ্ত ব্যালেন্স নেই',
+          'Expired Card': 'মেয়াদোত্তীর্ণ কার্ড',
           "Thank you... You have subscribed to Senaeya App":
               'ধন্যবাদ... আপনি সেনাইয়া অ্যাপে সাবস্ক্রাইব করেছেন',
           'Update': 'আপডেট',
@@ -1810,6 +1816,8 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'গাড়ির ধরন',
         },
         'hi': {
+          'INSUFFICIENT BALANCE': 'अपर्याप्त शेष राशि',
+          'Expired Card': 'समाप्त हो चुका कार्ड',
           "Thank you... You have subscribed to Senaeya App":
               'धन्यवाद... आपने सेनाइया ऐप को सब्सक्राइब कर लिया है',
           'Update': 'अद्यतन',
@@ -2412,6 +2420,8 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'कारों के प्रकार',
         },
         'fil': {
+          'INSUFFICIENT BALANCE': 'Kulang ang Balanse',
+          'Expired Card': 'Nag-expire na ang Card',
           "Thank you... You have subscribed to Senaeya App":
               'Salamat... Naka-subscribe ka na sa Senaeya App',
           'Update': 'I-update',
@@ -3050,6 +3060,8 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'Mga Uri ng Sasakyan',
         },
         'ur': {
+          'INSUFFICIENT BALANCE': 'ناکافی بیلنس',
+          'Expired Card': 'میعاد ختم ہونے والا کارڈ',
           "Thank you... You have subscribed to Senaeya App":
               'شکریہ... آپ نے ثناعیہ ایپ کو سبسکرائب کر لیا ہے',
           'Update': 'اپ ڈیٹ',
