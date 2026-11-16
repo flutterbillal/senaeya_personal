@@ -226,11 +226,17 @@ void openSubscriptionWebView(BuildContext context, String paymentUrl,
             );
             return NavigationDecision.prevent;
           } else if (request.url.contains("message=DECLINED")) {
+            bool isExpire = false;
+            if (request.url.contains("EXPIRED")) {
+              isExpire = true;
+            }
             // User explicitly cancelled from a cancellation URL
             isPaymentHandled = true;
             logger.i("Payment Declined URL detected: ${request.url}");
             CustomAlert.showInfo(
+              title: isExpire ? 'Expired' : '',
               context: Get.context!,
+              titleBackgroundColor: isExpire ? Colors.red : null,
               message:
                   "${'Payment Failed'.tr}\n ${'Your subscription payment was not successful.'.tr}",
               onPressed: () {
@@ -245,6 +251,7 @@ void openSubscriptionWebView(BuildContext context, String paymentUrl,
             logger.i("Payment Declined URL detected: ${request.url}");
             CustomAlert.showInfo(
               title: 'INSUFFICIENT BALANCE'.tr,
+              titleBackgroundColor: Colors.red,
               context: Get.context!,
               message:
                   "${'Payment Failed'.tr}\n ${'Your subscription payment was not successful.'.tr}",

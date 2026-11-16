@@ -82,7 +82,6 @@ class CustomAlertDialog extends StatelessWidget {
                     Center(child: image),
                     SizedBox(height: 12.h),
                   ],
-
                   CustomText(
                     text: message,
                     textAlign: TextAlign.center,
@@ -90,9 +89,7 @@ class CustomAlertDialog extends StatelessWidget {
                     color: Colors.black87,
                     overflow: TextOverflow.visible,
                   ),
-
                   SizedBox(height: 18.h),
-
                   SizedBox(
                     width: double.infinity,
                     child: ElevatedButton(
@@ -163,6 +160,7 @@ class CustomAlert {
     required String message,
     String title = '',
     String? buttonText,
+    Color? titleBackgroundColor,
     VoidCallback? onPressed,
     Widget? image,
   }) {
@@ -172,7 +170,7 @@ class CustomAlert {
       message: message,
       buttonText: buttonText,
       onPressed: onPressed,
-      titleBackgroundColor: const Color(0xFF1771B7),
+      titleBackgroundColor: titleBackgroundColor ?? const Color(0xFF1771B7),
       image: image,
     );
   }
@@ -308,7 +306,6 @@ class CustomAlert {
                           Center(child: image),
                           SizedBox(height: 12.h),
                         ],
-
                         CustomText(
                           text: message,
                           textAlign: TextAlign.center,
@@ -337,7 +334,8 @@ class CustomAlert {
                               borderRadius: BorderRadius.circular(24.r),
                             ),
                             child: ElevatedButton(
-                              onPressed: onNoPressed ?? () => Navigator.of(context).pop(),
+                              onPressed: onNoPressed ??
+                                  () => Navigator.of(context).pop(),
                               style: ElevatedButton.styleFrom(
                                 backgroundColor: Colors.transparent,
                                 foregroundColor: Colors.white,
@@ -360,7 +358,8 @@ class CustomAlert {
                         SizedBox(width: 12.w),
                         Expanded(
                           child: ElevatedButton(
-                            onPressed: onYesPressed ?? () => Navigator.pop(context),
+                            onPressed:
+                                onYesPressed ?? () => Navigator.pop(context),
                             style: ElevatedButton.styleFrom(
                               backgroundColor: const Color(0xFF1771B7),
                               foregroundColor: Colors.white,
@@ -490,7 +489,8 @@ class CustomAlert {
                         SizedBox(
                           width: double.infinity,
                           child: ElevatedButton(
-                            onPressed: onYesPressed ?? () => Navigator.of(context).pop(),
+                            onPressed: onYesPressed ??
+                                () => Navigator.of(context).pop(),
                             style: ElevatedButton.styleFrom(
                               backgroundColor: const Color(0xFF1771B7),
                               foregroundColor: Colors.white,
@@ -521,7 +521,8 @@ class CustomAlert {
                               borderRadius: BorderRadius.circular(24.r),
                             ),
                             child: ElevatedButton(
-                              onPressed: onNoPressed ?? () => Navigator.of(context).pop(),
+                              onPressed: onNoPressed ??
+                                  () => Navigator.of(context).pop(),
                               style: ElevatedButton.styleFrom(
                                 backgroundColor: Colors.transparent,
                                 foregroundColor: AppColors.red,
