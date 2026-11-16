@@ -144,7 +144,7 @@ class InvoiceScreen extends StatelessWidget {
                     ),
                     CustomText(
                       text:
-                          "CR: ${controller.invoiceScreenModel.value?.data?.workshop?.crn ?? ''}",
+                          "CR: 7003313876",
                       fontWeight: FontWeight.w400,
                       fontSize: 14.w,
                     ),

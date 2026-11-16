@@ -1,4 +1,4 @@
-﻿import 'package:get/get.dart';
+import 'package:get/get.dart';
 
 /*'Change engine oil'.tr,
 'Change the engine oil filter'.tr,
@@ -15,6 +15,8 @@ class AppTranslations extends Translations {
   @override
   Map<String, Map<String, String>> get keys => {
         'en': {
+          "Thank you... You have subscribed to Senaeya App":
+              'Thank you... You have subscribed to Senaeya App',
           'Update': 'Update',
           'spare parts': 'spare parts',
           'confirm_password': 'Confirm Password',
@@ -609,13 +611,15 @@ class AppTranslations extends Translations {
           'location_selected_successfully': 'Location selected successfully!',
         },
         'ar': {
+          "Thank you... You have subscribed to Senaeya App":
+              'شكراً لك... لقد اشتركت في تطبيق الصناعية',
           'Update': 'تحديث',
           'spare parts': 'قطع غيار',
           'confirm_password': 'تأكيد كلمة المرور',
           'new_password': 'كلمة المرور الجديدة (اختياري)',
           'VAT Number (optional)': 'رقم ضريبة القيمة المضافة (اختياري)',
           'Customer name': 'اسم العميل',
-          'VIN Chassis number (17 characters)': 'رقم هيكل السيارة (17 حرف)',
+          'VIN Chassis number (17 characters)': 'رقم ه3يكل السيارة (17 حرف)',
           'A new app update is available. Please update the app to continue.':
               'تحديث جديد للتطبيق متاح. يرجى تحديث التطبيق للمتابعة.',
           'A message has been sent to the customer to pick up the car':
@@ -1194,6 +1198,8 @@ class AppTranslations extends Translations {
           'location_selected_successfully': 'تم تحديد الموقع بنجاح!',
         },
         'bn': {
+          "Thank you... You have subscribed to Senaeya App":
+              'ধন্যবাদ... আপনি সেনাইয়া অ্যাপে সাবস্ক্রাইব করেছেন',
           'Update': 'আপডেট',
           'spare parts': 'স্পেয়ার পার্টস',
           'confirm_password': 'পাসওয়ার্ড নিশ্চিত করুন',
@@ -1804,6 +1810,8 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'গাড়ির ধরন',
         },
         'hi': {
+          "Thank you... You have subscribed to Senaeya App":
+              'धन्यवाद... आपने सेनाइया ऐप को सब्सक्राइब कर लिया है',
           'Update': 'अद्यतन',
           'spare parts': 'स्पेयर पार्ट्स',
           'VAT Number (optional)': 'वैट नंबर (वैकल्पिक)',
@@ -2404,6 +2412,8 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'कारों के प्रकार',
         },
         'fil': {
+          "Thank you... You have subscribed to Senaeya App":
+              'Salamat... Naka-subscribe ka na sa Senaeya App',
           'Update': 'I-update',
           'spare parts': 'mga piyesa',
           'confirm_password': 'Kumpirmahin ang Password',
@@ -3040,6 +3050,8 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'Mga Uri ng Sasakyan',
         },
         'ur': {
+          "Thank you... You have subscribed to Senaeya App":
+              'شکریہ... آپ نے ثناعیہ ایپ کو سبسکرائب کر لیا ہے',
           'Update': 'اپ ڈیٹ',
           'spare parts': 'اسپیئر پارٹس',
           'confirm_password': 'پاس ورڈ کی تصدیق کریں',
