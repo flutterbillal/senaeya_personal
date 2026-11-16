@@ -234,7 +234,7 @@ void openSubscriptionWebView(BuildContext context, String paymentUrl,
             isPaymentHandled = true;
             logger.i("Payment Declined URL detected: ${request.url}");
             CustomAlert.showInfo(
-              title: isExpire ? 'Expired' : '',
+              title: isExpire ? 'Expired Card' : '',
               context: Get.context!,
               titleBackgroundColor: isExpire ? Colors.red : null,
               message:
