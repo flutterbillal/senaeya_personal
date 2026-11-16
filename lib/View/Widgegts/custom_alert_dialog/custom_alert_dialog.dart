@@ -64,7 +64,7 @@ class CustomAlertDialog extends StatelessWidget {
                   ),
                 ),
                 child: CustomText(
-                  text: title,
+                  text: title.tr,
                   textAlign: TextAlign.center,
                   fontSize: 16.w,
                   fontWeight: FontWeight.bold,
