@@ -71,7 +71,8 @@ class EditProfileController extends GetxController {
       return false;
     }
     if (newPassword.length < 8) {
-      showCustomSnackBar("helper_user_password_must_be_at_least_8_characters".tr);
+      showCustomSnackBar(
+          "helper_user_password_must_be_at_least_8_characters".tr);
       return false;
     }
     if (newPassword != confirmPassword) {
@@ -153,7 +154,8 @@ class EditProfileController extends GetxController {
       return;
     }
 
-    if (!isNewHelperPhoneVerified.value || verifiedHelperPhoneNumber.value != phone) {
+    if (!isNewHelperPhoneVerified.value ||
+        verifiedHelperPhoneNumber.value != phone) {
       showCustomSnackBar("please_verify_phone_for_helper_user".tr);
       return;
     }
@@ -164,7 +166,8 @@ class EditProfileController extends GetxController {
     }
 
     if (password.length < 8) {
-      showCustomSnackBar("helper_user_password_must_be_at_least_8_characters".tr);
+      showCustomSnackBar(
+          "helper_user_password_must_be_at_least_8_characters".tr);
       return;
     }
 
@@ -185,7 +188,8 @@ class EditProfileController extends GetxController {
       );
 
       if (response.statusCode == 200 || response.statusCode == 201) {
-        showCustomSnackBar("Additional user added successfully".tr, isError: false);
+        showCustomSnackBar("Additional user added successfully".tr,
+            isError: false);
         // Clear input controllers
         newHelperPhoneController.clear();
         newHelperPasswordController.clear();
@@ -206,7 +210,11 @@ class EditProfileController extends GetxController {
           } catch (_) {}
         }
         showCustomSnackBar(
-          resBody?['message'] ?? response.statusText ?? "Something went wrong",
+          (resBody?['message']?.toString().isNotEmpty == true)
+              ? resBody!['message'].toString().tr
+              : (response.statusText?.isNotEmpty == true
+                  ? response.statusText!.tr
+                  : "Something went wrong".tr),
         );
       }
     } catch (e) {
@@ -241,7 +249,8 @@ class EditProfileController extends GetxController {
         // Rollback UI change
         additionalUsersList[index].status = originalStatus;
         additionalUsersList.refresh();
-        showCustomSnackBar(response.statusText ?? "Failed to update user status");
+        showCustomSnackBar(
+            response.statusText ?? "Failed to update user status");
       }
     } catch (e) {
       // Rollback UI change
@@ -267,7 +276,8 @@ class EditProfileController extends GetxController {
       );
 
       if (response.statusCode == 200 || response.statusCode == 204) {
-        showCustomSnackBar("Additional user deleted successfully".tr, isError: false);
+        showCustomSnackBar("Additional user deleted successfully".tr,
+            isError: false);
       } else {
         // Rollback UI
         additionalUsersList.insert(index, removedUser);
@@ -307,7 +317,7 @@ class EditProfileController extends GetxController {
       if (response.statusCode == 200) {
         return true;
       } else {
-        showCustomSnackBar("Invalid OTP");
+        showCustomSnackBar("invalid_otp".tr);
         return false;
       }
     } catch (e) {

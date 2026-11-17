@@ -1722,7 +1722,7 @@ class AddCustomerScreenController extends GetxController {
 
         return true;
       } else {
-        showCustomSnackBar("Invalid OTP");
+        showCustomSnackBar("invalid_otp".tr);
         isOtpVerified(false);
         return false;
       }

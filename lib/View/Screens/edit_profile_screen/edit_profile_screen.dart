@@ -274,7 +274,7 @@ class EditProfileScreen extends StatelessWidget {
                                               CustomText(
                                                 text: controller
                                                         .showAddUserForm.value
-                                                    ? 'Cancel'.tr
+                                                    ? 'cancel'.tr
                                                     : 'add_user'.tr,
                                                 color: Colors.white,
                                                 fontSize: 12.sp,
