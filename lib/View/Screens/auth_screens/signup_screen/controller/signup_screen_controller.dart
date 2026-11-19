@@ -372,7 +372,7 @@ class SignupScreenController extends GetxController {
         }
 
         appLog("Error response: ${response.body}");
-        showCustomSnackBar(errorMessage);
+        showCustomSnackBar(errorMessage.tr);
       }
     } catch (e) {
       isCreatingAccount(false);

@@ -1,4 +1,4 @@
-import 'package:get/get.dart';
+﻿import 'package:get/get.dart';
 
 /*'Change engine oil'.tr,
 'Change the engine oil filter'.tr,
@@ -15,9 +15,6 @@ class AppTranslations extends Translations {
   @override
   Map<String, Map<String, String>> get keys => {
         'en': {
-          "A workshop user with this mobile number already exists in the system":
-              "A workshop user with this mobile number already exists in the system",
-          'New Additional User': 'New Additional User',
           'INSUFFICIENT BALANCE': 'INSUFFICIENT BALANCE',
           'Expired Card': 'Expired Card',
           "Thank you... You have subscribed to Senaeya App":
@@ -616,9 +613,8 @@ class AppTranslations extends Translations {
           'location_selected_successfully': 'Location selected successfully!',
         },
         'ar': {
-          "A workshop user with this mobile number already exists in the system":
-              "يوجد مستخدم ورشة بالفعل برقم الجوال هذا في النظام",
-          'New Additional User': 'مستخدم إضافي جديد',
+          'Add User': 'إضافة مستخدم',
+          'Contact already exists': 'رقم الجوال مستخدم في ورشة أخرى',
           'INSUFFICIENT BALANCE': 'الرصيد غير كافٍ',
           'Expired Card': 'بطاقة منتهية الصلاحية',
           "Thank you... You have subscribed to Senaeya App":
@@ -629,7 +625,7 @@ class AppTranslations extends Translations {
           'new_password': 'كلمة المرور الجديدة (اختياري)',
           'VAT Number (optional)': 'رقم ضريبة القيمة المضافة (اختياري)',
           'Customer name': 'اسم العميل',
-          'VIN Chassis number (17 characters)': 'رقم هيكل السيارة (17 حرف)',
+          'VIN Chassis number (17 characters)': 'رقم ه3يكل السيارة (17 حرف)',
           'A new app update is available. Please update the app to continue.':
               'تحديث جديد للتطبيق متاح. يرجى تحديث التطبيق للمتابعة.',
           'A message has been sent to the customer to pick up the car':
@@ -1208,9 +1204,8 @@ class AppTranslations extends Translations {
           'location_selected_successfully': 'تم تحديد الموقع بنجاح!',
         },
         'bn': {
-          "A workshop user with this mobile number already exists in the system":
-              "এই মোবাইল নম্বর সহ একজন ওয়ার্কশপ ব্যবহারকারী ইতিমধ্যে সিস্টেমে বিদ্যমান",
-          'New Additional User': 'নতুন অতিরিক্ত ব্যবহারকারী',
+          'Add User': 'ব্যবহারকারী যোগ করুন',
+          'Contact already exists': 'কন্টাক্ট ইতিমধ্যে বিদ্যমান',
           'INSUFFICIENT BALANCE': 'পর্যাপ্ত ব্যালেন্স নেই',
           'Expired Card': 'মেয়াদোত্তীর্ণ কার্ড',
           "Thank you... You have subscribed to Senaeya App":
@@ -1825,9 +1820,8 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'গাড়ির ধরন',
         },
         'hi': {
-          "A workshop user with this mobile number already exists in the system":
-              "इस मोबाइल नंबर के साथ एक वर्कशॉप उपयोगकर्ता पहले से ही सिस्टम में मौजूद है",
-          'New Additional User': 'नया अतिरिक्त उपयोगकर्ता',
+          'Add User': 'उपयोगकर्ता जोड़ें',
+          'Contact already exists': 'संपर्क पहले से मौजूद है',
           'INSUFFICIENT BALANCE': 'अपर्याप्त शेष राशि',
           'Expired Card': 'समाप्त हो चुका कार्ड',
           "Thank you... You have subscribed to Senaeya App":
@@ -2432,9 +2426,8 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'कारों के प्रकार',
         },
         'fil': {
-          "A workshop user with this mobile number already exists in the system":
-              "Mayroon nang user ng workshop na may ganitong numero ng mobile sa system",
-          'New Additional User': 'Bagong Karagdagang User',
+          'Add User': 'Magdagdag ng User',
+          'Contact already exists': 'Umiiral na ang contact.',
           'INSUFFICIENT BALANCE': 'Kulang ang Balanse',
           'Expired Card': 'Nag-expire na ang Card',
           "Thank you... You have subscribed to Senaeya App":
@@ -3075,9 +3068,8 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'Mga Uri ng Sasakyan',
         },
         'ur': {
-          "A workshop user with this mobile number already exists in the system":
-              "اس موبائل نمبر کے ساتھ ایک ورکشاپ صارف پہلے سے سسٹم میں موجود ہے",
-          'New Additional User': 'نیا اضافی صارف',
+          'Add User': 'صارف شامل کریں',
+          'Contact already exists': 'رابطہ پہلے سے موجود ہے۔ ',
           'INSUFFICIENT BALANCE': 'ناکافی بیلنس',
           'Expired Card': 'میعاد ختم ہونے والا کارڈ',
           "Thank you... You have subscribed to Senaeya App":
