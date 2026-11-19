@@ -628,7 +628,7 @@ class AppTranslations extends Translations {
           'new_password': 'كلمة المرور الجديدة (اختياري)',
           'VAT Number (optional)': 'رقم ضريبة القيمة المضافة (اختياري)',
           'Customer name': 'اسم العميل',
-          'VIN Chassis number (17 characters)': 'رقم ه3يكل السيارة (17 حرف)',
+          'VIN Chassis number (17 characters)': 'رقم هيكل السيارة (17 حرف)',
           'A new app update is available. Please update the app to continue.':
               'تحديث جديد للتطبيق متاح. يرجى تحديث التطبيق للمتابعة.',
           'A message has been sent to the customer to pick up the car':
