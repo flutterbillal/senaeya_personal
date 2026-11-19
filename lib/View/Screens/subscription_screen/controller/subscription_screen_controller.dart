@@ -58,6 +58,7 @@ class SubscriptionScreenController extends GetxController {
         }
         // launchUrl(Uri.parse(preparation.checkoutUrl));
         openSubscriptionWebView(Get.context!, preparation.checkoutUrl,
+            couponCode: successCuponCode,
             vatPercent: '15',
             paymentSuccessUrl: preparation.callbackUrl,
             packageId: subscriptionsList[0].sId ?? '',
