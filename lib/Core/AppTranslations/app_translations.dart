@@ -613,6 +613,7 @@ class AppTranslations extends Translations {
           'location_selected_successfully': 'Location selected successfully!',
         },
         'ar': {
+          'New Additional User': 'إضافة مستخدم جديد',
           'Add User': 'إضافة مستخدم',
           'Contact already exists': 'رقم الجوال مستخدم في ورشة أخرى',
           'INSUFFICIENT BALANCE': 'الرصيد غير كافٍ',
@@ -1204,6 +1205,7 @@ class AppTranslations extends Translations {
           'location_selected_successfully': 'تم تحديد الموقع بنجاح!',
         },
         'bn': {
+          'New Additional User': 'নতুন অতিরিক্ত ব্যবহারকারী',
           'Add User': 'ব্যবহারকারী যোগ করুন',
           'Contact already exists': 'কন্টাক্ট ইতিমধ্যে বিদ্যমান',
           'INSUFFICIENT BALANCE': 'পর্যাপ্ত ব্যালেন্স নেই',
@@ -1820,7 +1822,7 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'গাড়ির ধরন',
         },
         'hi': {
-          'Add User': 'उपयोगकर्ता जोड़ें',
+          'New Additional User': 'नया अतिरिक्त उपयोगकर्ता',
           'Contact already exists': 'संपर्क पहले से मौजूद है',
           'INSUFFICIENT BALANCE': 'अपर्याप्त शेष राशि',
           'Expired Card': 'समाप्त हो चुका कार्ड',
@@ -2426,6 +2428,7 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'कारों के प्रकार',
         },
         'fil': {
+          'New Additional User': 'Bagong Karagdagang User',
           'Add User': 'Magdagdag ng User',
           'Contact already exists': 'Umiiral na ang contact.',
           'INSUFFICIENT BALANCE': 'Kulang ang Balanse',
@@ -3068,6 +3071,7 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'Mga Uri ng Sasakyan',
         },
         'ur': {
+          'New Additional User': 'نیا اضافی صارف',
           'Add User': 'صارف شامل کریں',
           'Contact already exists': 'رابطہ پہلے سے موجود ہے۔ ',
           'INSUFFICIENT BALANCE': 'ناکافی بیلنس',
