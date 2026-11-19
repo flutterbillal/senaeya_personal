@@ -8,7 +8,7 @@ import GoogleMaps
     _ application: UIApplication,
     didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
   ) -> Bool {
-    GMSServices.provideAPIKey("AIzaSyAPmMSGXC8ObSN97aIsw7yaRAhwJRGk-5g")
+    GMSServices.provideAPIKey("AIzaSyCMdxAZpZMl6-PaF9P9k5ngnnXCzGH0HFo")
     GeneratedPluginRegistrant.register(with: self)
     return super.application(application, didFinishLaunchingWithOptions: launchOptions)
   }
