@@ -613,6 +613,7 @@ class AppTranslations extends Translations {
           'location_selected_successfully': 'Location selected successfully!',
         },
         'ar': {
+          'select_location': 'اختر الموقع',
           'confirm_location': 'تأكيد الموقع',
           'New Additional User': 'إضافة مستخدم جديد',
           'Add User': 'إضافة مستخدم',
@@ -1195,8 +1196,6 @@ class AppTranslations extends Translations {
           'works_and_cars_title': 'الأعمال والسيارات',
           'workshop_work_button': 'أعمال الورشة',
           'types_of_cars_button': 'أنواع السيارات',
-          'select_location': 'اختر الموقع',
-          'confirm_location': 'تأكيد الموقع',
           'location_services_disabled':
               'خدمات الموقع معطلة. يرجى تفعيل خدمات الموقع.',
           'location_permission_required':
@@ -1206,6 +1205,7 @@ class AppTranslations extends Translations {
           'location_selected_successfully': 'تم تحديد الموقع بنجاح!',
         },
         'bn': {
+          'select_location': 'অবস্থান নির্বাচন করুন',
           'confirm_location': 'অবস্থান নিশ্চিত করুন',
           'New Additional User': 'নতুন অতিরিক্ত ব্যবহারকারী',
           'Add User': 'ব্যবহারকারী যোগ করুন',
@@ -1824,6 +1824,7 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'গাড়ির ধরন',
         },
         'hi': {
+          'select_location': 'स्थान चुनें',
           'confirm_location': 'स्थान की पुष्टि करें',
           'New Additional User': 'नया अतिरिक्त उपयोगकर्ता',
           'Contact already exists': 'संपर्क पहले से मौजूद है',
@@ -2431,6 +2432,7 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'कारों के प्रकार',
         },
         'fil': {
+          'select_location': 'Pumili ng Lokasyon',
           'confirm_location': 'Kumpirmahin ang Lokasyon',
           'New Additional User': 'Bagong Karagdagang User',
           'Add User': 'Magdagdag ng User',
@@ -3075,6 +3077,7 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'Mga Uri ng Sasakyan',
         },
         'ur': {
+          'select_location': 'مقام منتخب کریں',
           'confirm_location': 'مقام کی تصدیق کریں',
           'New Additional User': 'نیا اضافی صارف',
           'Add User': 'صارف شامل کریں',
@@ -3689,8 +3692,6 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'گاڑیوں کی اقسام',
           'please_fill_all_fields': 'يرجى ملء جميع الحقول',
           'expense_added_successfully': 'تم إضافة المصاريف بنجاح',
-          'select_location': 'منتخب کریں مقام',
-          'confirm_location': 'تصدیق کریں مقام',
           'location_services_disabled':
               'مقام کی خدمات غیر فعال ہیں۔ براہ کرم مقام کی خدمات کو فعال کریں۔',
           'location_permission_required':
