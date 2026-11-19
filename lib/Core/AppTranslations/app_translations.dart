@@ -613,6 +613,7 @@ class AppTranslations extends Translations {
           'location_selected_successfully': 'Location selected successfully!',
         },
         'ar': {
+          'confirm_location': 'تأكيد الموقع',
           'New Additional User': 'إضافة مستخدم جديد',
           'Add User': 'إضافة مستخدم',
           'Contact already exists': 'رقم الجوال مستخدم في ورشة أخرى',
@@ -1205,6 +1206,7 @@ class AppTranslations extends Translations {
           'location_selected_successfully': 'تم تحديد الموقع بنجاح!',
         },
         'bn': {
+          'confirm_location': 'অবস্থান নিশ্চিত করুন',
           'New Additional User': 'নতুন অতিরিক্ত ব্যবহারকারী',
           'Add User': 'ব্যবহারকারী যোগ করুন',
           'Contact already exists': 'কন্টাক্ট ইতিমধ্যে বিদ্যমান',
@@ -1822,6 +1824,7 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'গাড়ির ধরন',
         },
         'hi': {
+          'confirm_location': 'स्थान की पुष्टि करें',
           'New Additional User': 'नया अतिरिक्त उपयोगकर्ता',
           'Contact already exists': 'संपर्क पहले से मौजूद है',
           'INSUFFICIENT BALANCE': 'अपर्याप्त शेष राशि',
@@ -2428,6 +2431,7 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'कारों के प्रकार',
         },
         'fil': {
+          'confirm_location': 'Kumpirmahin ang Lokasyon',
           'New Additional User': 'Bagong Karagdagang User',
           'Add User': 'Magdagdag ng User',
           'Contact already exists': 'Umiiral na ang contact.',
@@ -3071,6 +3075,7 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'Mga Uri ng Sasakyan',
         },
         'ur': {
+          'confirm_location': 'مقام کی تصدیق کریں',
           'New Additional User': 'نیا اضافی صارف',
           'Add User': 'صارف شامل کریں',
           'Contact already exists': 'رابطہ پہلے سے موجود ہے۔ ',
