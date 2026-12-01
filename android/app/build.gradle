@@ -76,7 +76,10 @@ android {
 
     buildTypes {
         release {
-            signingConfig = signingConfigs.getByName("release")
+            // Use release keystore locally when key.properties exists; fallback to debug on CI runners for Shorebird patching
+            signingConfig = keystorePropertiesFile.exists()
+                    ? signingConfigs.getByName("release")
+                    : signingConfigs.getByName("debug")
             minifyEnabled true
             shrinkResources true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'

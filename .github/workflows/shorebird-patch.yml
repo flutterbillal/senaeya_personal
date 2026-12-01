@@ -1,0 +1,74 @@
+name: Shorebird Auto Patch (All Stores)
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      release_version:
+        description: 'Release version to patch (e.g. 1.0.9+19 or latest)'
+        required: false
+        default: 'latest'
+        type: string
+
+jobs:
+  patch-android:
+    name: Patch Android (${{ matrix.flavor }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        flavor:
+          - playstore
+          - huawei
+          - samsung
+          - xiaomi
+          - honor
+    env:
+      SHOREBIRD_TOKEN: ${{ secrets.SHOREBIRD_TOKEN }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Setup Shorebird
+        uses: shorebirdtech/setup-shorebird@v1
+        with:
+          cache: true
+
+      - name: Publish Android Patch (${{ matrix.flavor }})
+        run: |
+          RELEASE_VER="${{ inputs.release_version || 'latest' }}"
+          shorebird patch android \
+            --flavor=${{ matrix.flavor }} \
+            --release-version="$RELEASE_VER" \
+            --track=stable \
+            --dart-define=APP_FLAVOR=${{ matrix.flavor }}
+
+  patch-ios:
+    name: Patch iOS (App Store)
+    runs-on: macos-latest
+    env:
+      SHOREBIRD_TOKEN: ${{ secrets.SHOREBIRD_TOKEN }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Shorebird
+        uses: shorebirdtech/setup-shorebird@v1
+        with:
+          cache: true
+
+      - name: Publish iOS Patch
+        run: |
+          RELEASE_VER="${{ inputs.release_version || 'latest' }}"
+          shorebird patch ios \
+            --release-version="$RELEASE_VER" \
+            --track=stable \
+            --no-codesign
