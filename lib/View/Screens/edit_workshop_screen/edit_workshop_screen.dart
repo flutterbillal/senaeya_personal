@@ -108,12 +108,12 @@ class EditWorkshopScreen extends StatelessWidget {
                               requiredField(
                                 controller.taxNumberController,
                                 'tax_number_vat'.tr,
-                                requiredDouble: true,
+                                requiredDouble: false,
                                 readOnly: controller
                                         .taxNumberController.text.isNotEmpty
                                     ? true
                                     : false,
-                                requiredSingle: true,
+                                requiredSingle: false,
                                 isTaxNumber: true,
                                 inputFormatters: [
                                   FilteringTextInputFormatter.digitsOnly,

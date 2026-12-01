@@ -3,6 +3,7 @@ import 'package:Senaeya/Service/socket_service.dart';
 import 'package:Senaeya/Utils/AppLog/app_log.dart';
 import 'package:Senaeya/Utils/ToastMsg/toast_message.dart';
 import 'package:Senaeya/View/Screens/notification_screen/model/notification_model.dart';
+import 'package:Senaeya/View/Widgegts/custom_alert_dialog/custom_alert_dialog.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -101,7 +102,7 @@ class NotificationController extends GetxController {
               String fcmToken = await SharePrefsHelper.getString(
                   SharedPreferenceValue.fcmToken);
               if (notification.presentDevice != fcmToken) {
-                onLogOut();
+                _showLoggedInAnotherDeviceDialog();
                 return;
               }
             }
@@ -129,6 +130,25 @@ class NotificationController extends GetxController {
     } catch (e) {
       appLog('Failed to register notification socket: $e');
     }
+  }
+
+  void _showLoggedInAnotherDeviceDialog() {
+    final context = Get.context;
+    if (context == null) {
+      // No context available (app may be in background), logout directly
+      onLogOut();
+      return;
+    }
+
+    CustomAlert.showInfo(
+      context: context,
+      message: 'logged_in_another_device'.tr,
+      buttonText: 'OK'.tr,
+      onPressed: () {
+        Navigator.of(context).pop();
+        onLogOut();
+      },
+    );
   }
 
   Future<void> onLogOut() async {

@@ -1,4 +1,4 @@
-﻿import 'package:get/get.dart';
+import 'package:get/get.dart';
 
 /*'Change engine oil'.tr,
 'Change the engine oil filter'.tr,
@@ -15,6 +15,12 @@ class AppTranslations extends Translations {
   @override
   Map<String, Map<String, String>> get keys => {
         'en': {
+          'Session expired, please log in': 'Session expired, please log in',
+          'Update Available': 'Update Available',
+          'A new update has been downloaded. Please close and reopen the app to apply it.':
+              'A new update has been downloaded. Please close and reopen the app to apply it.',
+          'A new update is available. It will be applied on next app launch.':
+              'A new update is available. It will be applied on next app launch.',
           'INSUFFICIENT BALANCE': 'INSUFFICIENT BALANCE',
           'Expired Card': 'Expired Card',
           "Thank you... You have subscribed to Senaeya App":
@@ -353,6 +359,7 @@ class AppTranslations extends Translations {
           'send': 'Send',
           'or_contact_us_via_whatsapp': 'Or contact us via WhatsApp',
           'logout_confirm': 'Do you want to log out?',
+          'logged_in_another_device': 'Your account has been logged in on another device. You will be logged out.',
           'yes': 'Yes',
           'no': 'No',
           'install_whatsapp': 'Please install WhatsApp to contact us.',
@@ -613,6 +620,12 @@ class AppTranslations extends Translations {
           'location_selected_successfully': 'Location selected successfully!',
         },
         'ar': {
+          'Session expired, please log in': 'انتهت الجلسة، يرجى تسجيل الدخول',
+          'Update Available': 'يتوفر تحديث جديد',
+          'A new update has been downloaded. Please close and reopen the app to apply it.':
+              'تم تنزيل تحديث جديد. يرجى إغلاق التطبيق وإعادة فتحه لتطبيقه.',
+          'A new update is available. It will be applied on next app launch.':
+              'يتوفر تحديث جديد. سيتم تطبيقه عند فتح التطبيق في المرة القادمة.',
           'select_location': 'اختر الموقع',
           'confirm_location': 'تأكيد الموقع',
           'New Additional User': 'إضافة مستخدم جديد',
@@ -954,6 +967,7 @@ class AppTranslations extends Translations {
           'send': 'إرسال',
           'or_contact_us_via_whatsapp': 'أو تواصل معنا عبر واتساب',
           'logout_confirm': 'هل تريد تسجيل الخروج؟',
+          'logged_in_another_device': 'تم تسجيل الدخول إلى حسابك من جهاز آخر. سيتم تسجيل خروجك.',
           'yes': 'نعم',
           'no': 'لا',
           'install_whatsapp': 'يرجى تثبيت واتساب للتواصل معنا.',
@@ -1205,6 +1219,12 @@ class AppTranslations extends Translations {
           'location_selected_successfully': 'تم تحديد الموقع بنجاح!',
         },
         'bn': {
+          'Session expired, please log in': 'সেশন শেষ হয়ে গেছে, অনুগ্রহ করে লগ ইন করুন',
+          'Update Available': 'নতুন আপডেট উপলব্ধ',
+          'A new update has been downloaded. Please close and reopen the app to apply it.':
+              'একটি নতুন আপডেট ডাউনলোড হয়েছে। এটি প্রয়োগ করতে অনুগ্রহ করে অ্যাপটি বন্ধ করে আবার চালু করুন।',
+          'A new update is available. It will be applied on next app launch.':
+              'একটি নতুন আপডেট উপলব্ধ আছে। পরবর্তীবার অ্যাপ চালু করার সময় এটি প্রয়োগ হবে।',
           'select_location': 'অবস্থান নির্বাচন করুন',
           'confirm_location': 'অবস্থান নিশ্চিত করুন',
           'New Additional User': 'নতুন অতিরিক্ত ব্যবহারকারী',
@@ -1566,6 +1586,7 @@ class AppTranslations extends Translations {
           'or_contact_us_via_whatsapp':
               'অথবা হোয়াটসঅ্যাপের মাধ্যমে আমাদের সাথে যোগাযোগ করুন',
           'logout_confirm': 'আপনি কি লগ আউট করতে চান?',
+          'logged_in_another_device': 'আপনার অ্যাকাউন্ট অন্য একটি ডিভাইসে লগ ইন হয়েছে। আপনাকে লগ আউট করা হবে।',
           'yes': 'হ্যাঁ',
           'no': 'না',
           'install_whatsapp':
@@ -1824,6 +1845,12 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'গাড়ির ধরন',
         },
         'hi': {
+          'Session expired, please log in': 'सत्र समाप्त हो गया है, कृपया लॉग इन करें',
+          'Update Available': 'नया अपडेट उपलब्ध है',
+          'A new update has been downloaded. Please close and reopen the app to apply it.':
+              'एक नया अपडेट डाउनलोड हो गया है। इसे लागू करने के लिए कृपया ऐप को बंद करके फिर से खोलें।',
+          'A new update is available. It will be applied on next app launch.':
+              'एक नया अपडेट उपलब्ध है। अगली बार ऐप खोलने पर यह लागू हो जाएगा।',
           'select_location': 'स्थान चुनें',
           'confirm_location': 'स्थान की पुष्टि करें',
           'New Additional User': 'नया अतिरिक्त उपयोगकर्ता',
@@ -2178,6 +2205,7 @@ class AppTranslations extends Translations {
           'or_contact_us_via_whatsapp':
               'या व्हाट्सएप के माध्यम से हमसे संपर्क करें',
           'logout_confirm': 'क्या आप लॉग आउट करना चाहते हैं?',
+          'logged_in_another_device': 'आपके खाते में किसी अन्य डिवाइस पर लॉग इन किया गया है। आपको लॉग आउट कर दिया जाएगा।',
           'yes': 'हाँ',
           'no': 'नहीं',
           'install_whatsapp':
@@ -2432,6 +2460,12 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'कारों के प्रकार',
         },
         'fil': {
+          'Session expired, please log in': 'Nag-expire na ang session, mangyaring mag-log in',
+          'Update Available': 'May Bagong Update',
+          'A new update has been downloaded. Please close and reopen the app to apply it.':
+              'Na-download na ang bagong update. Mangyaring isara at buksan muli ang app upang mailapat ito.',
+          'A new update is available. It will be applied on next app launch.':
+              'May bagong update na magagamit. Ilalapat ito sa susunod na pagbukas ng app.',
           'select_location': 'Pumili ng Lokasyon',
           'confirm_location': 'Kumpirmahin ang Lokasyon',
           'New Additional User': 'Bagong Karagdagang User',
@@ -2809,6 +2843,7 @@ class AppTranslations extends Translations {
           'or_contact_us_via_whatsapp':
               'O makipag-ugnayan sa amin sa pamamagitan ng WhatsApp',
           'logout_confirm': 'Gusto mo bang mag-log out?',
+          'logged_in_another_device': 'Ang iyong account ay naka-log in sa ibang device. Ikaw ay ilo-log out.',
           'yes': 'Oo',
           'no': 'Hindi',
           'install_whatsapp':
@@ -3077,6 +3112,12 @@ class AppTranslations extends Translations {
           'types_of_cars_button': 'Mga Uri ng Sasakyan',
         },
         'ur': {
+          'Session expired, please log in': 'سیشن ختم ہو گیا ہے، براہ کرم لاگ ان کریں',
+          'Update Available': 'نیا اپ ڈیٹ دستیاب ہے',
+          'A new update has been downloaded. Please close and reopen the app to apply it.':
+              'ایک نیا اپ ڈیٹ ڈاؤن لوڈ ہو گیا ہے۔ اسے لاگو کرنے کے لیے براہ کرم ایپ کو بند کر کے دوبارہ کھولیں۔',
+          'A new update is available. It will be applied on next app launch.':
+              'ایک نیا اپ ڈیٹ دستیاب ہے۔ اگلی بار ایپ کھولنے پر یہ لاگو ہو جائے گا۔',
           'select_location': 'مقام منتخب کریں',
           'confirm_location': 'مقام کی تصدیق کریں',
           'New Additional User': 'نیا اضافی صارف',
@@ -3437,6 +3478,7 @@ class AppTranslations extends Translations {
           'send': 'بھیجیں',
           'or_contact_us_via_whatsapp': 'یا واٹس ایپ کے ذریعے ہم سے رابطہ کریں',
           'logout_confirm': 'کیا آپ لاگ آؤٹ کرنا چاہتے ہیں؟',
+          'logged_in_another_device': 'آپ کے اکاؤنٹ میں کسی اور ڈیوائس سے لاگ ان کیا گیا ہے۔ آپ کو لاگ آؤٹ کر دیا جائے گا۔',
           'yes': 'ہاں',
           'no': 'نہیں',
           'install_whatsapp': 'ہم سے رابطے کے لیے واٹس ایپ انسٹال کریں۔',

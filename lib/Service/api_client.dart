@@ -131,9 +131,9 @@ class ApiClient extends GetxService {
       if (response.statusCode == 401) {
         appLog('API returned 401 for GET $uri. Body: ${response.body}');
         await _handle401Unauthorized();
-        return const Response(
+        return Response(
           statusCode: 401,
-          statusText: 'Session expired, please log in',
+          statusText: 'Session expired, please log in'.tr,
         );
       }
 
@@ -229,9 +229,9 @@ class ApiClient extends GetxService {
       if (response.statusCode == 401) {
         appLog('API returned 401 for POST $uri. Body: ${response.body}');
         await _handle401Unauthorized();
-        return const Response(
+        return Response(
           statusCode: 401,
-          statusText: 'Session expired, please log in',
+          statusText: 'Session expired, please log in'.tr,
         );
       }
 
@@ -300,9 +300,9 @@ class ApiClient extends GetxService {
       if (response.statusCode == 401) {
         appLog('API returned 401 for PATCH $uri. Body: ${response.body}');
         await _handle401Unauthorized();
-        return const Response(
+        return Response(
           statusCode: 401,
-          statusText: 'Session expired, please log in',
+          statusText: 'Session expired, please log in'.tr,
         );
       }
 
@@ -376,9 +376,9 @@ class ApiClient extends GetxService {
       appLog('====> API Response: [${response.statusCode}}] $uri\n$content');
       if (response.statusCode == 401) {
         await _handle401Unauthorized();
-        return const Response(
+        return Response(
           statusCode: 401,
-          statusText: 'Session expired, please log in',
+          statusText: 'Session expired, please log in'.tr,
         );
       }
 
@@ -452,9 +452,9 @@ class ApiClient extends GetxService {
       appLog('====> API Response: [${response.statusCode}}] $uri\n$content');
       if (response.statusCode == 401) {
         await _handle401Unauthorized();
-        return const Response(
+        return Response(
           statusCode: 401,
-          statusText: 'Session expired, please log in',
+          statusText: 'Session expired, please log in'.tr,
         );
       }
 
@@ -499,9 +499,9 @@ class ApiClient extends GetxService {
           .timeout(const Duration(seconds: timeoutInSeconds));
       if (response.statusCode == 401) {
         await _handle401Unauthorized();
-        return const Response(
+        return Response(
           statusCode: 401,
-          statusText: 'Session expired, please log in',
+          statusText: 'Session expired, please log in'.tr,
         );
       }
 
@@ -589,9 +589,9 @@ class ApiClient extends GetxService {
       );
       if (response.statusCode == 401) {
         await _handle401Unauthorized();
-        return const Response(
+        return Response(
           statusCode: 401,
-          statusText: 'Session expired, please log in',
+          statusText: 'Session expired, please log in'.tr,
         );
       }
 
@@ -632,9 +632,9 @@ class ApiClient extends GetxService {
           .timeout(const Duration(seconds: timeoutInSeconds));
       if (response.statusCode == 401) {
         await _handle401Unauthorized();
-        return const Response(
+        return Response(
           statusCode: 401,
-          statusText: 'Session expired, please log in',
+          statusText: 'Session expired, please log in'.tr,
         );
       }
       return handleResponse(response, uri);
@@ -665,9 +665,9 @@ class ApiClient extends GetxService {
     );
     if (response.statusCode == 401) {
       _handle401Unauthorized();
-      return const Response(
+      return Response(
         statusCode: 401,
-        statusText: 'Session expired, please log in',
+        statusText: 'Session expired, please log in'.tr,
       );
     }
 

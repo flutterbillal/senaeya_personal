@@ -10,6 +10,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:Senaeya/Helper/shared_prefe/shared_prefe.dart';
 import 'package:package_info_plus/package_info_plus.dart';
+import 'package:shorebird_code_push/shorebird_code_push.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../../../Service/api_client.dart';
@@ -39,11 +40,51 @@ class HomeController extends GetxController {
   RxBool workShopWorkIsLoading = false.obs;
   RxString workShopName = "".obs;
 
+  // Shorebird updater
+  final _shorebirdUpdater = ShorebirdUpdater();
+
   @override
   void onInit() async {
     init ? null : initial();
     init = true;
     super.onInit();
+  }
+
+  /// Check for a Shorebird patch and prompt user to restart if one is applied
+  Future<void> checkForShorebirdUpdate() async {
+    try {
+      final status = await _shorebirdUpdater.checkForUpdate();
+      if (status == UpdateStatus.upToDate) return;
+
+      if (status == UpdateStatus.outdated) {
+        // A new patch is available — download it silently in background
+        await _shorebirdUpdater.update();
+        // After download completes, show dialog asking user to close & reopen app
+        _showPatchUpdateDialog(restartRequired: true);
+      } else if (status == UpdateStatus.restartRequired) {
+        // Patch already downloaded, just needs a restart
+        _showPatchUpdateDialog(restartRequired: true);
+      }
+    } catch (e) {
+      debugPrint('Shorebird patch check error: $e');
+    }
+  }
+
+  void _showPatchUpdateDialog({bool restartRequired = false}) {
+    if (Get.context == null) return;
+    CustomAlert.showInfo(
+      context: Get.context!,
+      title: '🚀 ${'Update Available'.tr}',
+      message: restartRequired
+          ? 'A new update has been downloaded. Please close and reopen the app to apply it.'
+              .tr
+          : 'A new update is available. It will be applied on next app launch.'
+              .tr,
+      buttonText: 'OK'.tr,
+      onPressed: () {
+        Navigator.of(Get.context!).pop();
+      },
+    );
   }
 
   void showLoginAlertDialog() {
@@ -59,27 +100,34 @@ class HomeController extends GetxController {
   Future<void> fetchLatestVersion() async {
     String latestVersionNumber = "1.0.5";
     String iosLatestVersion = "1.0.5";
+    String androidDevVersion = "1.0.5";
+    String iosDevVersion = "1.0.5";
     Response response = await ApiClient.getData(ApiConstant.appVersion);
     if (response.statusCode == 200) {
       latestVersionNumber = response.body['data']['androidVersion'] ?? "1.0.5";
       iosLatestVersion = response.body['data']['iosVersion'] ?? "1.0.5";
+      androidDevVersion =
+          response.body['data']['androidDeveloperVersion'] ?? "1.0.5";
+      iosDevVersion = response.body['data']['iosDeveloperVersion'] ?? "1.0.5";
     }
 
     PackageInfo packageInfo = await PackageInfo.fromPlatform();
     String currentVersionNumber = packageInfo.version;
 
     if (Platform.isAndroid) {
-      if (latestVersionNumber != currentVersionNumber) {
+      if (latestVersionNumber != currentVersionNumber &&
+          androidDevVersion != latestVersionNumber) {
         showAppUpdateDialog();
       }
     } else if (Platform.isIOS) {
-      if (iosLatestVersion != currentVersionNumber) {
+      if (iosLatestVersion != currentVersionNumber &&
+          iosDevVersion != latestVersionNumber) {
         showAppUpdateDialog();
       }
     }
   }
 
-  showAppUpdateDialog() {
+  showAppUpdateDialog({String? current, String? dev}) {
     showDialog(
       context: Get.context!,
       barrierDismissible: false,
@@ -117,6 +165,7 @@ class HomeController extends GetxController {
 
   Future<void> initial() async {
     fetchLatestVersion();
+    checkForShorebirdUpdate();
     token = await SharePrefsHelper.getString(SharedPreferenceValue.token);
     workShopId = await SharePrefsHelper.getString(
       SharedPreferenceValue.workshopId,

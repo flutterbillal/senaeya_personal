@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:Senaeya/Core/AppRoute/app_route.dart';
 import 'package:Senaeya/Helper/shared_prefe/shared_prefe.dart';
+import 'package:Senaeya/Utils/AppConst/app_flavor.dart';
 import 'package:Senaeya/Utils/AppLog/app_log.dart';
 import 'package:Senaeya/View/Screens/edit_profile_screen/models/profile_screen_model.dart';
 import 'package:Senaeya/View/Screens/home_screen/controller/home_controller.dart';
@@ -60,16 +61,10 @@ class MenuController extends GetxController {
   void goToAboutUs() =>
       Get.toNamed(AppRoute.aboutUsScreen, arguments: {'from': 'aboutUs'});
   void goToAppRating() {
-    const androidUrl =
-        'https://play.google.com/store/apps/details?id=com.fahadalfayez.senaeya';
-
-    const hueaweiUrl = 'https://appgallery.huawei.com/app/C116338049';
-    const gelaxyUrl =
-        'https://galaxystore.samsung.com/detail/com.fahadalfayez.senaeya';
-
-    const iosUrl = 'https://apps.apple.com/app/senaeya-الصناعية/id6756404472';
-
-    final String storeUrl = Platform.isAndroid ? gelaxyUrl : iosUrl;
+    // Uses AppFlavor to automatically pick the correct store URL
+    // based on which flavor this APK/AAB was built with.
+    final String storeUrl =
+        Platform.isAndroid ? AppFlavor.androidStoreUrl : AppFlavor.iosStoreUrl;
     launchUrl(storeUrl);
   }
 

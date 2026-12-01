@@ -34,7 +34,7 @@ Widget requiredField(
               fontSize: fontSize,
               validator: isTaxNumber ? (value) {
                 final v = (value ?? '').trim();
-                if (v.isEmpty) return 'This field is required'.tr;
+                if (v.isEmpty) return null;
                 if (!v.startsWith('3')) {
                   return 'tax_number_must_start_with_3'.tr;
                 }

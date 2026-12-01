@@ -56,7 +56,6 @@ class DefaultFirebaseOptions {
     projectId: 'senaeya-59503',
     storageBucket: 'senaeya-59503.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyCCP5qQCRr58x-kXIG-Dl82RSxLWZ_nJD0',
     appId: '1:353734963603:ios:468dddd0181ed96d787866',

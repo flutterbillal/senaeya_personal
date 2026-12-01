@@ -1,0 +1,17 @@
+# This file is used to configure the Shorebird updater used by your app.
+# Learn more at https://docs.shorebird.dev
+# This file does not contain any sensitive information and should be checked into version control.
+
+# Default app_id (used if no flavor is matched)
+app_id: 6f8005ff-b2dd-4a18-9411-9246b6106443
+
+# Flavor-specific app IDs — each store gets its own Shorebird app
+# so patches can be sent to each store independently.
+flavors:
+  playstore: 6f8005ff-b2dd-4a18-9411-9246b6106443
+  huawei: 640bbb68-7470-4071-abd3-d0d7161c20d2
+  samsung: 59421a42-680d-4acf-aed0-adb0b149351d
+  xiaomi: b3832b86-72ba-4b4f-99c8-d979621e7ebb
+  honor: a9de3700-9d7e-4b37-a819-92d074379960
+
+# auto_update: false

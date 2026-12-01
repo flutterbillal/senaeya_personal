@@ -37,8 +37,32 @@ android {
         applicationId = "com.fahadalfayez.senaeya"
         minSdkVersion flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
-        versionCode =  13
+        versionCode =  19
         versionName = flutter.versionName
+    }
+
+    flavorDimensions "store"
+    productFlavors {
+        playstore {
+            dimension "store"
+            applicationIdSuffix ""
+        }
+        huawei {
+            dimension "store"
+            applicationIdSuffix ""
+        }
+        samsung {
+            dimension "store"
+            applicationIdSuffix ""
+        }
+        xiaomi {
+            dimension "store"
+            applicationIdSuffix ""
+        }
+        honor {
+            dimension "store"
+            applicationIdSuffix ""
+        }
     }
 
     signingConfigs {
