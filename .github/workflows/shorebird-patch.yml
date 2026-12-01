@@ -73,4 +73,5 @@ jobs:
             --release-version="$RELEASE_VER" \
             --track=stable \
             --allow-asset-diffs \
+            --allow-native-diffs \
             --no-codesign
