@@ -108,19 +108,19 @@ flutter:
   fonts:
     - family: Calibri
       fonts:
-        - asset: lib/core/font/calibri-bold.ttf
-        - asset: lib/core/font/calibri-bold-italic.ttf
-        - asset: lib/core/font/calibri-italic.ttf
-        - asset: lib/core/font/calibri-regular.ttf
+        - asset: lib/Core/font/calibri-bold.ttf
+        - asset: lib/Core/font/calibri-bold-italic.ttf
+        - asset: lib/Core/font/calibri-italic.ttf
+        - asset: lib/Core/font/calibri-regular.ttf
     - family: Helvetica
       fonts:
-        - asset: lib/core/font/Helvetica-Bold.ttf
-        - asset: lib/core/font/Helvetica.ttf
-        - asset: lib/core/font/Helvetica-BoldOblique.ttf
-        - asset: lib/core/font/helvetica-compressed-5871d14b6903a.otf
-        - asset: lib/core/font/helvetica-light-587ebe5a59211.ttf
-        - asset: lib/core/font/Helvetica-Oblique.ttf
-        - asset: lib/core/font/helvetica-rounded-bold-5871d05ead8de.otf
+        - asset: lib/Core/font/Helvetica-Bold.ttf
+        - asset: lib/Core/font/Helvetica.ttf
+        - asset: lib/Core/font/Helvetica-BoldOblique.ttf
+        - asset: lib/Core/font/helvetica-compressed-5871d14b6903a.otf
+        - asset: lib/Core/font/helvetica-light-587ebe5a59211.ttf
+        - asset: lib/Core/font/Helvetica-Oblique.ttf
+        - asset: lib/Core/font/helvetica-rounded-bold-5871d05ead8de.otf
 
     - family: Cairo
       fonts:
