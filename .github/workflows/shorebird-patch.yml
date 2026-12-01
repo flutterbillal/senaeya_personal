@@ -49,6 +49,7 @@ jobs:
             --flavor=${{ matrix.flavor }} \
             --release-version="$RELEASE_VER" \
             --track=stable \
+            --allow-asset-diffs \
             --dart-define=APP_FLAVOR=${{ matrix.flavor }}
 
   patch-ios:
@@ -71,4 +72,5 @@ jobs:
           shorebird patch ios \
             --release-version="$RELEASE_VER" \
             --track=stable \
+            --allow-asset-diffs \
             --no-codesign
