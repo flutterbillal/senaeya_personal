@@ -1,6 +1,6 @@
 import 'package:Senaeya/Utils/AppImg/app_img.dart';
 import 'package:Senaeya/View/Widgegts/custom_text/custom_text.dart';
-import 'package:Senaeya/utils/AppColors/app_colors.dart';
+import 'package:Senaeya/Utils/AppColors/app_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flutter_widget_from_html/flutter_widget_from_html.dart';

@@ -4,7 +4,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:Senaeya/Utils/AppIcons/app_icons.dart';
 import 'package:Senaeya/View/Widgegts/custom_text/custom_text.dart';
 import '../../../Utils/AppImg/app_img.dart';
-import '../../../utils/AppColors/app_colors.dart';
+import '../../../Utils/AppColors/app_colors.dart';
 
 class CustomCard extends StatelessWidget {
   const CustomCard({

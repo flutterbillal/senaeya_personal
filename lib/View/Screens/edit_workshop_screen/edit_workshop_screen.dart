@@ -2,7 +2,7 @@ import 'package:Senaeya/Utils/AppImg/app_img.dart';
 import 'package:Senaeya/View/Screens/edit_workshop_screen/controller/edit_workshop_controller.dart';
 import 'package:Senaeya/View/Screens/edit_workshop_screen/widget/edit_workshop_widget.dart';
 import 'package:Senaeya/View/Screens/edit_workshop_screen/widget/working_hour_selection.dart';
-import 'package:Senaeya/utils/AppColors/app_colors.dart';
+import 'package:Senaeya/Utils/AppColors/app_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_svg/flutter_svg.dart';

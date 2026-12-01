@@ -5,7 +5,7 @@ import 'package:Senaeya/View/Screens/auth_screens/login_screen/widgets/custom_te
 import 'package:Senaeya/View/Screens/menu/contact_us_screen/controller/contact_us_controller.dart';
 import 'package:Senaeya/View/Screens/nav_screen/controller/navigation_controller.dart';
 import 'package:Senaeya/View/Widgegts/custom_text/custom_text.dart';
-import 'package:Senaeya/utils/AppColors/app_colors.dart';
+import 'package:Senaeya/Utils/AppColors/app_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:get/get.dart';

@@ -11,7 +11,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:Senaeya/View/Screens/home_screen/controller/home_controller.dart';
 import 'package:get/get.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:Senaeya/View/Screens/Menu/menu_drawer/menu_drawer_screen.dart';
+import 'package:Senaeya/View/Screens/menu/menu_drawer/menu_drawer_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
